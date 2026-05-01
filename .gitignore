@@ -1,0 +1,8 @@
+out/
+target/
+bd_examen_final.db
+*.class
+*.jar
+*.log
+.idea/
+.vscode/
